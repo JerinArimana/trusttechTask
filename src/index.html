@@ -1,0 +1,194 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+    <link href="./input.css" rel="stylesheet" />
+    <link href="./output.css" rel="stylesheet" />
+    <link href="./css/custom.css" rel="stylesheet" />
+  </head>
+
+  <body>
+    <header
+      class="header fixed top-0 z-50 flex h-[100px] w-full items-center justify-between bg-transparent"
+    >
+      <div class="container flex items-center justify-between">
+        <img
+          src="./image/logo.png"
+          alt="Logo"
+          class="w-full max-w-10 sm:max-w-20 md:max-w-24 lg:max-w-24"
+        />
+        <div class="flex items-center justify-between gap-2">
+          <img
+            src="./image/web.png"
+            alt="glob"
+            class="h-[10px] w-[10px] object-contain sm:h-[15px] sm:w-[15px] md:h-[20px] md:w-[20px] lg:h-[24px] lg:w-[24px]"
+          />
+          <select class="border-0 !text-[12px]" aria-label="country select">
+            <option selected>EN</option>
+            <option value="1">EN1</option>
+            <option value="2">EN1</option>
+            <option value="3">EN1</option>
+          </select>
+        </div>
+      </div>
+    </header>
+    <main class="pt-36">
+      <section>
+        <div class="container">
+          <div
+            class="grid md:grid-cols-2 gap-4 items-center"
+          >
+            <div class="lg:pr-36">
+              <h1 class="mb-4 text-[24px] !font-bold sm:text-[72]">
+                Get 20% Bonus
+                <span class="!block leading-none !font-medium"
+                  >Up to $1000</span
+                >
+              </h1>
+              <p class="mb-5">
+                Kickstart your trading journey with a powerful 20% boost to your
+                initial deposit - trade bigger, smart, and better from day one.
+              </p>
+              <button
+                class="!rounded-[2vw] bg-[#00A64F] px-4 py-2 text-[18px] leading-none text-white"
+              >
+                Claim 20% Bonus
+              </button>
+              <label class="!block !text-[18px] text-[#90BDF8]"
+                >Terms & Conditions</label
+              >
+            </div>
+            <div class="max-w-[450px] rounded-[20px] bg-[#ebecf0] p-10">
+              <h2 class="mb-0 pr-10 pb-0 !text-[29px] font-semibold capitalize">
+                Book your free Consultation Today
+              </h2>
+              <div class="mt-10 flex flex-col gap-4">
+                <input
+                  type="text"
+                  placeholder="Full Name"
+                  class="rounded-md bg-white px-3 py-2 text-[16px]"
+                />
+                <input
+                  type="email"
+                  placeholder="Email"
+                  class="rounded-md bg-white px-3 py-2 text-[16px]"
+                />
+                <input
+                  type="text"
+                  placeholder="City"
+                  class="rounded-md bg-white px-3 py-2 text-[16px]"
+                />
+                <input
+                  type="number"
+                  placeholder="Pin"
+                  class="rounded-md bg-white px-3 py-2 text-[16px]"
+                />
+                <button
+                  class="!rounded-[2vw] bg-[#00A64F] px-4 py-2 text-[18px] leading-none text-white"
+                >
+                  Register Now!
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="award py-20">
+        <div class="container">
+          <div class="grid grid-cols-3 gap-10 justify-center items-center">
+            <div>
+              <swiper-container
+                class="mySwiper"
+                pagination="true"
+                pagination-clickable="true"
+                navigation="false"
+                space-between="30"
+                centered-slides="true"
+                autoplay-delay="2500"
+                autoplay-disable-on-interaction="false"
+              >
+                <swiper-slide>
+                  <img
+                    src="./image/award1.png"
+                    alt="award"
+                    class="w-full max-w-[200px] !object-contain"
+                  />
+                </swiper-slide>
+                <swiper-slide>
+                  <img
+                    src="./image/award1.png"
+                    alt="award"
+                    class="w-full max-w-[200px] !object-contain"
+                  />
+                </swiper-slide>
+              </swiper-container>
+            </div>
+            <div class="flex justify-center items-center">
+              <img
+                src="./image/award2.png"
+                alt="award"
+                class="w-full max-w-[246px] !object-contain"
+              />
+            </div>
+            <div class="flex flex-col items-end justify-end gap-8">
+              <img
+                src="./image/award3.png"
+                alt="award"
+                class="w-full max-w-[170px] !object-contain"
+              />
+              <img
+                src="./image/award4.png"
+                alt="award"
+                class="w-full max-w-[160px] !object-contain"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="startJourny py-20">
+        <div class="container">
+          <h2 class="!font-bold !text-[42px] !leading-[45px] capitalize text-center">start your journey in 3 simple steps</h2>
+          <div class="grid md:grid-cols-3 gap-5 pt-5 justify-center md:justify-between">
+            <div>
+              <ul class="text-[28px] font-semibold mb-0 p-0 text-base/20">
+                <li class="flex justify-start items-center gap-3"><span class="text-[56px] text-[#D5D2ED] w-[70px] leading-none">01</span>Sign Up</li>
+                <li class="flex justify-start items-center gap-3"><span class="text-[56px] text-[#D5D2ED]  w-[70px] leading-none">02</span>Add Funds</li>
+                <li class="flex justify-start items-center gap-3"><span class="text-[56px] text-[#D5D2ED]  w-[70px] leading-none">03</span>Receive Bonus</li>
+              </ul>
+            </div>
+            <div>
+              <img src="./image/mobile.png" alt="mobile" class="mx-w-[350px] max-h-[700px]"/>
+            </div>
+            <div>
+              <h6 class="!text-[#313131] !text-[21px] !font-bold !leading-[32px] pb-10">Payment Partners</h6>
+              <div class="grid grid-cols-2 gap-7">
+                <img src="./image/p1.png" alt="partners" class="max-h-[45px]"/>
+                <img src="./image/p2.png" alt="partners" class="max-h-[60px]"/>
+                <img src="./image/p3.png" alt="partners" class="max-h-[45px]"/>
+                <img src="./image/p4.png" alt="partners" class="max-h-[60px]"/>
+                <img src="./image/p5.png" alt="partners" class="max-h-[38px]"/>
+                <img src="./image/p6.png" alt="partners" class="max-h-[45px]"/>
+                <img src="./image/p7.png" alt="partners" class="max-h-[45px]"/>
+                <img src="./image/p8.png" alt="partners" class="max-h-[45px]"/>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-element-bundle.min.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"
+    ></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
